@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mijn website</title>
     <link rel="stylesheet" href="main.css">
+    <script src="script.js" defer ></script>
 </head>
 
 <body>
@@ -35,12 +36,17 @@
 
         </div>
     </section>
-    <div>
 
-    </div>
 <footer>
     <div>
-<p>ik ben ali arafat </p>
+ <div id="cookie-banner" role="dialog" aria-label="Cookie-instellingen">
+    <p id="cookie-text">Ik gebruik cookies om mijn portfolio goed te laten werken. Ga je akkoord?</p>
+    <div class="cookie-buttons">
+      <button id="accept-button" onclick="acceptCookies()">Accepteren</button>
+      <button id="refuse-button" onclick="refuseCookies()">Weigeren</button>
+      <button id="refuse-again-button" onclick="refuseAgain()">Echt niet</button>
+    </div>
+  </div>
 </div>
 </footer>
 

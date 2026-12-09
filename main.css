@@ -212,3 +212,50 @@ img {
     height: 100%;
 }
 
+
+#cookie-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 1rem 1.5rem;
+  background: #1f2937;
+  color: #fff;
+
+}
+
+#cookie-text {
+  margin: 0;
+  flex: 1 1 280px;
+}
+
+.cookie-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+#cookie-banner button {
+  padding: 0.6rem 1.1rem;
+  border: 2px solid #fff;
+  border-radius: 6px;
+  background: transparent;
+  color: #fff;
+ 
+}
+
+
+#cookie-banner button:focus-visible {
+  background: #fff;
+  color: #1f2937;
+}
+
+#accept-button {
+  background: #fff;
+  color: #1f2937;
+}
+
+/* Stap 3: knop "Echt niet" is eerst verborgen */
+#refuse-again-button {
+  display: none;
+}
