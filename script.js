@@ -1,19 +1,3 @@
-// Get the current year
-let currentYear = new Date().getFullYear();
-
-let myName = "Ali arafat";
-
-// Calculate how many chests i opened in the treasure hour?
-let workDays = 15;
-let chipsPerDay = 0.6;
-let totalChips = workDays * chipsPerDay;
-
-let footerText = document.getElementById("footer-text");
-
-let greeting = "Hoi " + myName + "!";
-// greeting is now: Hoi Ali Arafat!
-
-
 
 const banner = document.getElementById("cookie-banner");
 const cookieText = document.getElementById("cookie-text");
@@ -21,22 +5,42 @@ const acceptButton = document.getElementById("accept-button");
 const refuseButton = document.getElementById("refuse-button");
 const refuseAgainButton = document.getElementById("refuse-again-button");
 
-
 function acceptCookies() {
-  banner.style.display = "none";
+    banner.style.display = "none";
 }
-
 
 function refuseCookies() {
-  cookieText.textContent = "Weet je het zeker? Zonder cookies werkt niet alles even goed.";
-  refuseButton.style.display = "none";
-  refuseAgainButton.style.display = "inline-block";
+    cookieText.textContent = "Weet je het zeker? Zonder cookies werkt niet alles even goed.";
+    refuseButton.style.display = "none";
+    refuseAgainButton.style.display = "inline-block";
 }
-
 
 function refuseAgain() {
-  cookieText.textContent = "Oké, geen probleem. Je keuze is genoteerd.";
-  refuseAgainButton.style.display = "none";
-  acceptButton.textContent = "Sluiten";
+    cookieText.textContent = "Oké, geen probleem. Je keuze is genoteerd.";
+    refuseAgainButton.style.display = "none";
+    acceptButton.textContent = "Sluiten";
 }
 
+// Get the current hour
+let hour = new Date().getHours();
+
+let greeting = document.getElementById("greeting");
+
+// Change greeting and color depending on the time
+
+if (hour < 6) {
+    greeting.innerHTML = "Nog wakker? Nog een potje zeker? 🌙";
+    greeting.style.backgroundColor = "darkblue";
+
+} else if (hour < 12) {
+    greeting.innerHTML = "Goedemorgen! Al ontbeten? ☀️";
+    greeting.style.backgroundColor = "lightyellow";
+
+} else if (hour < 18) {
+    greeting.innerHTML = "Goedemiddag! Nog even doorknallen? 🌤️";
+    greeting.style.backgroundColor = "orange";
+
+} else {
+    greeting.innerHTML = "Goedenavond! Tijd voor een potje? 🌆";
+    greeting.style.backgroundColor = "purple";
+}
