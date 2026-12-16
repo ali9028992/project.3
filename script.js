@@ -29,18 +29,48 @@ let greeting = document.getElementById("greeting");
 // Change greeting and color depending on the time
 
 if (hour < 6) {
-    greeting.innerHTML = "Nog wakker? Nog een potje zeker? 🌙";
+    greeting.innerHTML = "Nog wakker? Nog een potje zeker? ";
     greeting.style.backgroundColor = "darkblue";
 
 } else if (hour < 12) {
-    greeting.innerHTML = "Goedemorgen! Al ontbeten? ☀️";
+    greeting.innerHTML = "Goedemorgen! Al ontbeten? ";
     greeting.style.backgroundColor = "lightyellow";
 
 } else if (hour < 18) {
-    greeting.innerHTML = "Goedemiddag! Nog even doorknallen? 🌤️";
+    greeting.innerHTML = "Goedemiddag! Nog even doorknallen? ";
     greeting.style.backgroundColor = "orange";
 
 } else {
-    greeting.innerHTML = "Goedenavond! Tijd voor een potje? 🌆";
+    greeting.innerHTML = "Goedenavond! Tijd voor een potje? ";
     greeting.style.backgroundColor = "purple";
 }
+
+let isDark = false;
+
+// Switch to light mode
+function lightMode() {
+    document.body.style.backgroundColor = "green";
+    document.body.style.color = "black";
+}
+
+// Switch to dark mode
+function darkMode() {
+    document.body.style.backgroundColor = "#181818";
+    document.body.style.color = "green";
+}
+let clickcount = 0; 
+// Toggle between light and dark mode
+function toggleTheme() {
+    if (isDark === false) {
+        darkMode();
+        isDark = true;
+        document.getElementById("theme-button").innerHTML = "Light";
+    } else {
+        lightMode();
+        isDark = false;
+        document.getElementById("theme-button").innerHTML = "Dark";
+    }
+}
+
+
+
