@@ -72,5 +72,28 @@ function toggleTheme() {
     }
 }
 
+// Select the menu button and navigation links
+let menuButton = document.getElementById("menu-button");
+let navLinks = document.getElementById("nav-links");
 
+// Track if the menu is open
+let menuOpen = false;
+
+// Listen for button clicks
+if (menuButton && navLinks) {
+    menuButton.addEventListener("click", toggleMenu);
+}
+
+// Function to open and close the menu
+function toggleMenu() {
+    if (menuOpen === false) {
+        navLinks.classList.add("open");
+        menuButton.innerHTML = "✕";
+        menuOpen = true;
+    } else {
+        navLinks.classList.remove("open");
+        menuButton.innerHTML = "☰";
+        menuOpen = false;
+    }
+}
 
